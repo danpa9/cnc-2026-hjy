@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 채우기: 탭 제목과 공유 설명 -->
+  <title>[이름] · 포트폴리오</title>
+  <meta name="description" content="[한 줄 소개]">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="window">
+    <!-- 터미널 창 제목줄과 메뉴 -->
+    <header class="titlebar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="title">~/portfolio — [이름]</span>
+      <nav class="cmds" aria-label="섹션 이동">
+        <a href="#about">about</a>
+        <a href="#skills">skills</a>
+        <a href="#projects">projects</a>
+        <a href="#contact">contact</a>
+      </nav>
+      <button class="mode" type="button" data-mode-toggle aria-label="밝은 화면과 어두운 화면 전환">theme</button>
+    </header>
+
+    <main class="session">
+      <!-- 첫 화면 -->
+      <section class="block hero">
+        <p class="prompt"><span class="user">guest@portfolio</span>:<span class="path">~</span>$ whoami</p>
+        <!-- 채우기: 이름과 한 줄 소개 -->
+        <h1 class="name">[이름]<span class="cursor" aria-hidden="true">_</span></h1>
+        <p class="lead">[한 줄 소개]</p>
+        <p class="meta"># [전공·관심 분야]</p>
+      </section>
+
+      <!-- 소개 -->
+      <section class="block" id="about">
+        <p class="prompt"><span class="user">guest@portfolio</span>:<span class="path">~</span>$ cat about.md</p>
+        <!-- 채우기: 내가 준 정보로 2~3문장 -->
+        <p class="out">[소개 문단]</p>
+      </section>
+
+      <!-- 기술·도구: 써 본 것은 [x], 배우는 중은 [ ] -->
+      <section class="block" id="skills">
+        <p class="prompt"><span class="user">guest@portfolio</span>:<span class="path">~</span>$ ls skills/</p>
+        <div class="two">
+          <div>
+            <h2 class="label">써 본 것</h2>
+            <ul class="checks">
+              <li><b>[x]</b> OpenCode <span>AI 에이전트와 사이트 만들기</span></li>
+              <li><b>[x]</b> Git · GitHub Pages <span>저장소 관리와 배포</span></li>
+              <!-- 채우기: 써 본 도구를 한 줄씩 추가 -->
+              <li><b>[x]</b> [써 본 도구]</li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="label">배우는 중</h2>
+            <ul class="checks">
+              <!-- 채우기: 배우는 중인 도구를 한 줄씩 추가 -->
+              <li><b>[ ]</b> [배우는 중인 도구]</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 선택: 동아리·대외활동이 없으면 이 section 전체를 지우세요 -->
+      <section class="block" id="activities">
+        <p class="prompt"><span class="user">guest@portfolio</span>:<span class="path">~</span>$ history</p>
+        <ol class="log">
+          <li><time>[기간]</time><strong>[활동 이름]</strong><span>[한 줄 설명]</span></li>
+        </ol>
+      </section>
+
+      <!-- 프로젝트 -->
+      <section class="block" id="projects">
+        <p class="prompt"><span class="user">guest@portfolio</span>:<span class="path">~</span>$ ls -l projects/</p>
+        <div class="cards">
+          <!-- 프로젝트 카드 시작: 이 블록을 복사해 아래에 붙이면 카드가 추가됩니다 -->
+          <article class="card">
+            <h2 class="card-title">portfolio-site/</h2>
+            <p>OpenCode로 AI와 함께 만들고 GitHub Pages로 배포한 내 포트폴리오 사이트</p>
+            <dl>
+              <dt>role</dt><dd>기획 · 내용 작성 · 배포</dd>
+              <dt>tools</dt><dd class="tags"><span>OpenCode</span><span>Git</span><span>GitHub Pages</span></dd>
+            </dl>
+            <a class="link" href="./">./open</a>
+          </article>
+          <!-- 프로젝트 카드 끝 -->
+
+          <!-- 프로젝트 카드 시작 -->
+          <article class="card">
+            <h2 class="card-title">[프로젝트 이름]</h2>
+            <p>[한 줄 설명]</p>
+            <dl>
+              <dt>role</dt><dd>[내 역할]</dd>
+              <dt>tools</dt><dd class="tags"><span>[사용한 도구]</span></dd>
+            </dl>
+            <!-- 링크가 없으면 아래 줄을 지우세요 -->
+            <a class="link" href="[링크]">./open</a>
+          </article>
+          <!-- 프로젝트 카드 끝 -->
+        </div>
+      </section>
+
+      <!-- 연락처 -->
+      <section class="block" id="contact">
+        <p class="prompt"><span class="user">guest@portfolio</span>:<span class="path">~</span>$ cat contact.txt</p>
+        <ul class="contact">
+          <!-- 채우기: 없는 항목은 줄째로 지우세요 -->
+          <li><span>github</span><a href="[GitHub 주소]">[GitHub 주소]</a></li>
+          <li><span>email</span><a href="mailto:[공개용 이메일]">[공개용 이메일]</a></li>
+        </ul>
+        <p class="prompt end"><span class="user">guest@portfolio</span>:<span class="path">~</span>$ <span class="cursor" aria-hidden="true">_</span></p>
+      </section>
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>

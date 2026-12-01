@@ -1,0 +1,24 @@
+# 비밀 값 (Webhook 주소 등)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 수집 API 응답 캐시 (재실행 시 중복 요청 방지용 임시 파일)
+.cache/
+
+# 로그
+*.log
+
+# 운영체제·편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
