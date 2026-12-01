@@ -1,0 +1,40 @@
+{
+  "source_id": "go_blog",
+  "title": "Go 공식 블로그 최신 글",
+  "source_name": "The Go Blog",
+  "source_url": "https://go.dev/blog/feed.atom",
+  "license": "CC BY 4.0",
+  "collected_at": "2026-12-01T11:04:38+00:00",
+  "items": [
+    {
+      "title": "Go Turns 17",
+      "detail": "2026-11-10 09:00 KST",
+      "url": "https://go.dev/blog/17years",
+      "date_kst": "2026-11-10 09:00"
+    },
+    {
+      "title": "A new Go API for JSON",
+      "detail": "2026-11-04 09:00 KST",
+      "url": "https://go.dev/blog/jsonv2",
+      "date_kst": "2026-11-04 09:00"
+    },
+    {
+      "title": "Our Response To The eMudhra Key Disclosure Incident",
+      "detail": "2026-10-26 09:00 KST",
+      "url": "https://go.dev/blog/emudhra-incident",
+      "date_kst": "2026-10-26 09:00"
+    },
+    {
+      "title": "Help set Go's priorities for next year",
+      "detail": "2026-10-21 09:00 KST",
+      "url": "https://go.dev/blog/survey2026-announce",
+      "date_kst": "2026-10-21 09:00"
+    },
+    {
+      "title": "Interactive refactoring in gopls",
+      "detail": "2026-10-16 09:00 KST",
+      "url": "https://go.dev/blog/interactive-refactoring",
+      "date_kst": "2026-10-16 09:00"
+    }
+  ]
+}
