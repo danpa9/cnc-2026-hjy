@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 채우기: 탭 제목과 공유 설명 -->
+  <title>지용 · 포트폴리오</title>
+  <meta name="description" content="개 쩌는 컴공과 학생이 되고싶다">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- 왼쪽: 스크롤해도 고정되는 프로필 -->
+    <aside class="side">
+      <div class="side-top">
+        <!-- 채우기: 이름, 전공·관심 분야, 한 줄 소개 -->
+        <h1>지용</h1>
+        <p class="field">컴퓨터공학과</p>
+        <p class="lead">개 쩌는 컴공과 학생이 되고싶다</p>
+        <nav class="toc" aria-label="섹션 이동">
+          <a href="#about" data-spy>소개</a>
+          <a href="#projects" data-spy>프로젝트</a>
+        </nav>
+      </div>
+      <div class="side-bottom">
+        <button type="button" data-mode-toggle aria-label="밝은 화면과 어두운 화면 전환">화면 전환</button>
+      </div>
+    </aside>
+
+    <!-- 오른쪽: 내용 -->
+    <main class="content">
+      <section id="about">
+        <h2>소개</h2>
+        <!-- 채우기: 내가 준 정보로 2~3문장 -->
+        <p class="prose">안녕하세요, 컴퓨터공학과 지용입니다. 개 쩌는 컴공과 학생이 되고 싶습니다.</p>
+      </section>
+
+      <section id="projects">
+        <h2>프로젝트</h2>
+        <div class="projects">
+          <!-- 프로젝트 카드 시작: 이 블록을 복사해 아래에 붙이면 카드가 추가됩니다 -->
+          <article class="project">
+            <span class="period">2026</span>
+            <div>
+              <h3><a href="./">포트폴리오 사이트</a></h3>
+              <p>OpenCode로 AI와 함께 만들고 GitHub Pages로 배포한 내 포트폴리오 사이트예요.</p>
+              <p class="role">내 역할 · 기획, 내용 작성, 배포</p>
+              <ul class="pills small"><li>OpenCode</li><li>Git</li><li>GitHub Pages</li></ul>
+            </div>
+          </article>
+          <!-- 프로젝트 카드 끝 -->
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
